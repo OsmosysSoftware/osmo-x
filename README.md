@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved.** OsmoX is now maintained on Osmosys GitLab at <https://gitlab.osmosys.co/osmosys-research-and-development/osmox>. This GitHub repository is archived and read-only.
+
 # OsmoX
 
 Welcome to the OsmoX! 🚀
